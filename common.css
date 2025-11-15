@@ -1,0 +1,46 @@
+:root{
+    --blue-gray: #e1e8ea;
+    --blue-dark: #140a33;
+    --pale-blue:#433a69b5;
+    --jean-blue:#364b69;
+}
+html{
+    box-sizing: border-box;
+}
+*,*::before,*::after{
+    box-sizing: inherit;
+}
+#header{
+    background-color: var(--blue-gray);
+    padding: 1.3rem 0;
+}
+#header .header-wrapper .logo{
+    font-size: 2rem;
+    line-height: 2rem;
+}
+#header .header-wrapper .logo a{
+    color: black;
+    letter-spacing:7px;
+
+}
+#header .header-wrapper .user-action{
+    font-size: 1rem;
+    color: black;
+    gap: 1rem;
+}
+#header .header-wrapper .user-action .Logout-btn{
+    cursor: pointer;
+    margin-left: 2rem;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 3px 2px;
+    background-color: rgba(0, 0, 0, 0.873);
+    color: white;
+}
+#header .header-wrapper .user-action a{
+    color: black;
+    text-decoration: none;
+}
+#header .header-wrapper .user-action a:hover{
+    text-decoration: underline;
+}

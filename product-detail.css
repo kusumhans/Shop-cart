@@ -1,0 +1,116 @@
+
+.container1{
+    /* background-color: red; */
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+.row1{
+    height: 100%;
+    width: 30%;
+    /* background-color: gainsboro; */
+    margin-left: 2rem;   
+}
+
+
+.product-detail-wrapper{
+    padding-top: 3rem;
+}
+.product-img{
+    width: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.164);
+    border-radius: 10px;
+}
+.product-img img{
+    width: 100%;
+}
+.product-detail-action-detail{
+    /* border: 1px solid black; */
+    margin-top: 2rem;
+    width: 100%;
+    display: flex;
+}
+
+.product-detail-action{
+    background-color: rgb(248, 146, 13);
+    color: white;
+    font-size: 1.1rem;
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.product-detail{
+    /* background-color: rgb(247, 82, 6); */
+    color: white;
+    font-size: 1rem;
+    width: 50%;
+}
+.row2{
+    height: 100%;
+    width: 30%;
+    /* background-color: gray; */
+    margin-left: 2rem;
+    /* height: 100%; */
+    width: 60%;
+    margin-top: 2rem;
+}
+.product-information{
+    border: 1px solid rgba(0, 0, 0, 0.164);
+    border-radius: 10px;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+}
+.product-link{
+    margin-left: 1rem;
+    color: rgba(0, 0, 0, 0.375);
+}
+.product-link a{
+    color: rgba(0, 0, 0, 0.588);
+    margin-left: .4rem;
+    text-decoration: none;
+   
+}
+.product-link a:hover{
+    color: rgba(0, 0, 255, 0.584);
+    
+}
+.prodcut-name{
+    color: rgba(0, 0, 0, 0.351);
+    font-size: 1rem;
+    margin-left: 1.29rem;
+}
+.Extra{
+    color: rgba(0, 128, 0, 0.89);
+    font-size: 0.9rem;
+}
+.rupiees{
+    color: black;
+    font-size: 2rem;
+}
+.Protect-promise{
+    color: rgba(0, 0, 0, 0.671);
+    font-family: sans-serif;
+    font-size: 0.9rem;
+}
+.offers{
+    margin-top:  1.5rem;
+    font-size: 1rem;
+    color: black;
+}
+.product-description{
+    border: 1px solid rgba(0, 0, 0, 0.225);
+    border-radius: 10px;
+}
+.product-description-heading{
+    color: black;
+    font-size: 1.7rem;
+    margin-left: 1rem;
+    margin-top: 1rem;
+
+
+}
+.product-paragraph {
+    margin-left: 1rem;
+}
