@@ -14,6 +14,12 @@
     <link rel="stylesheet" href="cart.css" />
   </head>
   <body>
+
+     <div class="loader-backdrop" id="loader-backdrop">
+        <div class="loader4">
+        <div class="lds-spinner"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+     </div>
+    </div>
     <div class="homepage">
       <!-- header -->
       <nav id="header">
@@ -35,146 +41,14 @@
     </div>
 
     <div class="container">
-      <div class="row">
-        <h2 class="Cart-title text-center">Your Cart</h2>
-        <div class="cart-wrapper d-flex flex-row">
-          <div class="order-detail d-flex flex-column" id="order-detail ">
+      <div class="row ">
+        <h2 class="Cart-title text-center ">Your Cart</h2>
+        <div class="cart-wrapper d-flex flex-row" id="cart-wrapper">
+          <div class="order-detail d-flex flex-column" id="orderDetail">
             <!-- todo   -->
             <div class="order-detail-tittle fw-bold">order Detail</div>
-            <div class="order-detail-product d-flex flex-row">
-              <div class="order-detail-product-img d-flex">
-                <img src="img3" alt="" />
-              </div>
-              <div class="order-details-product-data d-flex flex-column justify-content-center">
-                <div>some product</div>
-                <div>&#8377; 10000</div>
-              </div>
-              <div class="order-detail-product-action d-flex flex-column">
-                <div class="order-detail-product-quantity">
-                  <div class="fw-bold">Quality</div>
-                  <div class="form-group">
-                    <select name="" id="" class="form-select">
-                      <option value="1">1</option>
-                      <option value="2">2</option>
-                      <option value="3">3</option>
-                      <option value="4">4</option>
-                      <option value="5">5</option>
-                    </select>
-                  </div>
-                </div>
-                <div class="order-detail-product-remove btn btn-danger">
-                  Remove
-                </div>
-              </div>
-            </div>
-            <hr>
-             <div class="order-detail-product d-flex flex-row">
-              <div class="order-detail-product-img d-flex">
-                <img src="img3" alt="" />
-              </div>
-              <div class="order-details-product-data d-flex flex-column justify-content-center">
-                <div>some product</div>
-                <div>&#8377; 10000</div>
-              </div>
-              <div class="order-detail-product-action d-flex flex-column">
-                <div class="order-detail-product-quantity">
-                  <div class="fw-bold">Quality</div>
-                  <div class="form-group">
-                    <select name="" id="" class="form-select">
-                      <option value="1">1</option>
-                      <option value="2">2</option>
-                      <option value="3">3</option>
-                      <option value="4">4</option>
-                      <option value="5">5</option>
-                    </select>
-                  </div>
-                </div>
-                <div class="order-detail-product-remove btn btn-danger">
-                  Remove
-                </div>
-              </div>
-            </div>
-            <hr>
-             <div class="order-detail-product d-flex flex-row">
-              <div class="order-detail-product-img d-flex">
-                <img src="img3" alt="" />
-              </div>
-              <div class="order-details-product-data d-flex flex-column justify-content-center">
-                <div>some product</div>
-                <div>&#8377; 10000</div>
-              </div>
-              <div class="order-detail-product-action d-flex flex-column">
-                <div class="order-detail-product-quantity">
-                  <div class="fw-bold">Quality</div>
-                  <div class="form-group">
-                    <select name="" id="" class="form-select">
-                      <option value="1">1</option>
-                      <option value="2">2</option>
-                      <option value="3">3</option>
-                      <option value="4">4</option>
-                      <option value="5">5</option>
-                    </select>
-                  </div>
-                </div>
-                <div class="order-detail-product-remove btn btn-danger">
-                  Remove
-                </div>
-              </div>
-            </div>
-            <hr>
-             <div class="order-detail-product d-flex flex-row">
-              <div class="order-detail-product-img d-flex">
-                <img src="img3" alt="" />
-              </div>
-              <div class="order-details-product-data d-flex flex-column justify-content-center">
-                <div>some product</div>
-                <div>&#8377; 10000</div>
-              </div>
-              <div class="order-detail-product-action d-flex flex-column">
-                <div class="order-detail-product-quantity">
-                  <div class="fw-bold">Quality</div>
-                  <div class="form-group">
-                    <select name="" id="" class="form-select">
-                      <option value="1">1</option>
-                      <option value="2">2</option>
-                      <option value="3">3</option>
-                      <option value="4">4</option>
-                      <option value="5">5</option>
-                    </select>
-                  </div>
-                </div>
-                <div class="order-detail-product-remove btn btn-danger">
-                  Remove
-                </div>
-              </div>
-            </div>
-            <hr>
-             <div class="order-detail-product d-flex flex-row">
-              <div class="order-detail-product-img d-flex">
-                <img src="img3" alt="" />
-              </div>
-              <div class="order-details-product-data d-flex flex-column justify-content-center">
-                <div>some product</div>
-                <div>&#8377; 10000</div>
-              </div>
-              <div class="order-detail-product-action d-flex flex-column">
-                <div class="order-detail-product-quantity">
-                  <div class="fw-bold">Quality</div>
-                  <div class="form-group">
-                    <select name="" id="" class="form-select">
-                      <option value="1">1</option>
-                      <option value="2">2</option>
-                      <option value="3">3</option>
-                      <option value="4">4</option>
-                      <option value="5">5</option>
-                    </select>
-                  </div>
-                </div>
-                <div class="order-detail-product-remove btn btn-danger">
-                  Remove
-                </div>
-              </div>
-            </div>
+           <div class="order-deatil-product d-flex flex-row ps-5"></div>
+        
           </div>
           <div class="price-detail d-flex flex-column" id="price-detail">
             <div class="price-detail-box">
@@ -185,7 +59,7 @@
                   class="price-detail-data-item d-flex flex-row justify-content-between"
                 >
                   <div>price</div>
-                  <div>&#8377; 10000</div>
+                  <div id="total-price"></div>
                 </div>
                 <div
                   class="price-detail-data-item d-flex flex-row justify-content-between"
@@ -205,7 +79,7 @@
                 >
                 
                   <div>Total</div>
-                  <div>&#8377; 9990</div>
+                  <div id="net-price"></div>
                 </div>
               </div>
             </div>
@@ -226,6 +100,8 @@
       </div>
     </div>
 
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
     <script
       src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
       integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
@@ -236,5 +112,7 @@
       integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
       crossorigin="anonymous"
     ></script>
+    <script src="js/common.js"></script>
+    <script src="js/cart.js"></script>
   </body>
 </html>
